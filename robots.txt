@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kosuariyaswanth1903-hub.github.io/sitemap.xml
